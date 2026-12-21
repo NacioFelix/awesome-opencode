@@ -250,6 +250,7 @@ OpenCode is also available as a **[Desktop App (Beta)](https://opencode.ai/downl
 | [OpenCode Go](https://opencode.ai/docs/go) | Low-cost subscription for popular models |
 | [Helicone](https://opencode.ai/docs/providers/#helicone) | LLM observability + gateway |
 | [Cloudflare AI Gateway](https://opencode.ai/docs/providers/#cloudflare-ai-gateway) | Unified endpoint, no separate API keys |
+| [Ace Data Cloud](https://docs.acedata.cloud/en/guides/coding/opencode_terminal#4-configure-by-cli-version) | Metered OpenAI-compatible chat, with separate custom-provider settings for OpenCode 1.x and 2.x |
 
 </details>
 
